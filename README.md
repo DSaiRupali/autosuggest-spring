@@ -1,4 +1,5 @@
 # autosuggest-spring
 
 
-# creating auto sugget application 
+ 
+# creating autosuggest application
